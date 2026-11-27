@@ -1,20 +1,20 @@
-{
-  "version": "1.0.1",
-  "buildNumber": 2,
-  "releaseDate": "2026-11-27",
-  "releaseNotes": "• In-App APK Updater with automatic GitHub release inspection and side navbar notification badge\n• Gender-contextualized Birthday Wishing feature with 16 friendly preloaded WhatsApp messages (8 Male, 8 Female)\n• Saveetha Engineering College (SEC) 2026 Academic Calendar integration with festive cultural greetings\n• Fixed calendar cell layout and eliminated 11px RenderFlex overflow on clicked cells\n• Enhanced demographic options with streamlined Male and Female options across profiles",
-  "isMandatory": false,
-  "minSupportedVersion": "1.0.0",
-  "downloadUrls": {
-    "arm64-v8a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
-    "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk",
-    "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
-    "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk"
-  },
-  "fileSizes": {
-    "arm64-v8a": 21759030,
-    "armeabi-v7a": 19553846,
-    "x86_64": 23251670,
-    "universal": 57282269
-  }
+﻿{
+    "buildNumber":  3,
+    "isMandatory":  false,
+    "releaseNotes":  "• In-app Home screen overlay update notification popup with 1-tap install\\n• Later snooze option with persistent Home update banner\\n• Auto-launching streamed APK download and native package installer\\n• Battery-optimized GitHub raw CDN version manifest checks\\n• 16 preloaded gender-contextualized WhatsApp birthday wishing messages",
+    "releaseDate":  "2026-11-27",
+    "downloadUrls":  {
+                         "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
+                         "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
+                         "arm64-v8a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
+                         "armeabi-v7a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
+                     },
+    "fileSizes":  {
+                      "universal":  57282269,
+                      "x86_64":  23251926,
+                      "arm64-v8a":  21759282,
+                      "armeabi-v7a":  19554102
+                  },
+    "minSupportedVersion":  "1.0.0",
+    "version":  "1.0.2"
 }
