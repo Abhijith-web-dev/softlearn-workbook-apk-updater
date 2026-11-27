@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "buildNumber": 1,
+  "releaseDate": "2026-11-27",
+  "releaseNotes": "Saveetha Engineering College 2026 Academic Calendar integration, festive greetings, optimized calendar UI with zero cell overflow, and gender demographic options.",
+  "isMandatory": false,
+  "minSupportedVersion": "1.0.0",
+  "downloadUrls": {
+    "arm64-v8a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
+    "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk",
+    "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
+    "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk"
+  },
+  "fileSizes": {
+    "arm64-v8a": 21700861,
+    "armeabi-v7a": 19446529,
+    "x86_64": 23127969,
+    "universal": 57282269
+  }
+}
