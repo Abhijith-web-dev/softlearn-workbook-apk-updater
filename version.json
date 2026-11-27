@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "buildNumber": 1,
+  "version": "1.0.1",
+  "buildNumber": 2,
   "releaseDate": "2026-11-27",
-  "releaseNotes": "Saveetha Engineering College 2026 Academic Calendar integration, festive greetings, optimized calendar UI with zero cell overflow, and gender demographic options.",
+  "releaseNotes": "• In-App APK Updater with automatic GitHub release inspection and side navbar notification badge\n• Gender-contextualized Birthday Wishing feature with 16 friendly preloaded WhatsApp messages (8 Male, 8 Female)\n• Saveetha Engineering College (SEC) 2026 Academic Calendar integration with festive cultural greetings\n• Fixed calendar cell layout and eliminated 11px RenderFlex overflow on clicked cells\n• Enhanced demographic options with streamlined Male and Female options across profiles",
   "isMandatory": false,
   "minSupportedVersion": "1.0.0",
   "downloadUrls": {
@@ -12,9 +12,9 @@
     "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk"
   },
   "fileSizes": {
-    "arm64-v8a": 21700861,
-    "armeabi-v7a": 19446529,
-    "x86_64": 23127969,
+    "arm64-v8a": 21759030,
+    "armeabi-v7a": 19553846,
+    "x86_64": 23251670,
     "universal": 57282269
   }
 }
