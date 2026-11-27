@@ -6,8 +6,8 @@ Official distribution guide for installing and updating the **Softlearn Workbook
 
 ## 📱 Current Release Specifications
 
-- **Version Name:** `v1.0.1`
-- **Build Number / VersionCode:** `2`
+- **Version Name:** `v1.0.2`
+- **Build Number / VersionCode:** `3`
 - **Release Date:** November 27, 2026
 - **Package Name:** `com.softlearn.workbook.android_app`
 - **Minimum Android Version:** Android 6.0 (Marshmallow, API 23)
@@ -21,19 +21,20 @@ Official distribution guide for installing and updating the **Softlearn Workbook
 
 If you already have any version of the Softlearn Workbook application installed:
 
-1. Open the **Softlearn Workbook** mobile app.
-2. Tap the **Menu icon (☰)** in the top-left corner to open the side navigation drawer.
-   - When a new version is published on GitHub, a prominent amber **`NEW`** badge will appear next to **App Updates**.
-3. Tap **App Updates**.
-4. The screen will display:
-   - Your currently installed version & build ID.
-   - The latest release available on GitHub and What's New changelog.
-   - The exact download size matched to your device processor.
-5. Tap **DOWNLOAD & INSTALL**.
-   - The app will stream the lightweight split APK with live download progress.
-6. Once downloaded, the Android Package Installer prompt will appear:
-   > *"Do you want to update this application? Your existing data will not be lost."*
-7. Tap **Update** $\rightarrow$ your app updates cleanly!
+1. **Home Screen Overlay Popup Notification:**
+   - When you launch the app, if an update is available on GitHub, an **Overlay Popup Box** will immediately appear on the Home dashboard.
+   - It displays:
+     - The new version and build number (`v1.0.2 • Build 3`).
+     - A side-by-side comparison with your installed version.
+     - Release notes and changelog highlights.
+     - Device architecture detection (e.g. `ARM64 (~20.8 MB)`).
+   - Tap **Update Now** to immediately start downloading with real-time progress and trigger the Android package installer.
+   - Or tap **Later** to dismiss the dialog for your current session.
+2. **Persistent Home Notification Banner:**
+   - If dismissed with "Later", a compact amber update notification banner remains visible at the top of your Home screen with an **UPDATE** button.
+3. **Side Navigation Drawer (`NEW` Badge):**
+   - Tap the **Menu icon (☰)** in the top-left corner anytime. An amber **`NEW`** badge and top-bar dot indicate the update is available.
+   - Tap **App Updates** to view full system information and manage updates.
 
 ---
 
