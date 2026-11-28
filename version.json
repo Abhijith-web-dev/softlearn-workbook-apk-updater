@@ -1,7 +1,7 @@
 ﻿{
-    "buildNumber": 11,
+    "buildNumber": 12,
     "isMandatory": false,
-    "releaseNotes": "• Added background 2-hour periodic update check using WorkManager (notifies every 2 hours when a new update is live)\n• Enabled true in-app APK download with live progress, byte-size verification, and automatic Package Installer launch\n• Added REQUEST_INSTALL_PACKAGES permission and browser fallback for seamless self-updating",
+    "releaseNotes": "• Removed all external browser redirects from mobile update & download buttons\n• Added native Android install-permission check & one-tap settings prompt with automatic resume-to-install\n• Added 30s stream timeout and resilient in-app download/install recovery",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -10,11 +10,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 61373712,
-        "x86_64": 23640742,
-        "arm64-v8a": 22148098,
-        "armeabi-v7a": 19959302
+        "universal": 61390036,
+        "x86_64": 23640686,
+        "arm64-v8a": 22148042,
+        "armeabi-v7a": 19975630
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.10"
+    "version": "1.0.11"
 }
