@@ -1,7 +1,7 @@
 ﻿{
-    "buildNumber": 12,
+    "buildNumber": 13,
     "isMandatory": false,
-    "releaseNotes": "• Removed all external browser redirects from mobile update & download buttons\n• Added native Android install-permission check & one-tap settings prompt with automatic resume-to-install\n• Added 30s stream timeout and resilient in-app download/install recovery",
+    "releaseNotes": "• Fixed all RenderFlex overflow issues in Employee Performance Dossier across narrow screens and accessibility text scaling\n• Upgraded Coverage employee cards with clean Request Removal and Performance Dossier action buttons\n• Optimized in-app updater with cached system info, 1% progress throttling, and lifecycle-safe notifications",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -10,11 +10,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 61390036,
-        "x86_64": 23640686,
-        "arm64-v8a": 22148042,
-        "armeabi-v7a": 19975630
+        "universal": 61390068,
+        "x86_64": 23640714,
+        "arm64-v8a": 22148070,
+        "armeabi-v7a": 19975658
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.11"
+    "version": "1.0.12"
 }
