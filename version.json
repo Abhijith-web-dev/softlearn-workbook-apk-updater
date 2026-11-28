@@ -1,8 +1,8 @@
 ﻿{
-    "buildNumber": 17,
+    "buildNumber": 18,
     "isMandatory": false,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "releaseNotes": "• Added 'Delete All' button alongside 7d and 14d purge controls in Admin Audit Trail (with zero UI overflow)\n• Added confirmation dialog and audit purge logging for full log cleanup on both Android and Web",
+    "releaseNotes": "• Added Permissions & Update Options card in the Update section showing live 'Install unknown apps' status with one-tap ALLOW NOW button\n• Added Save APK Copy to Downloads option and clear summary of all 3 in-app update paths",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -11,11 +11,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 61439321,
-        "x86_64": 23672860,
-        "arm64-v8a": 22180232,
-        "armeabi-v7a": 20024207
+        "universal": 61505327,
+        "x86_64": 23673336,
+        "arm64-v8a": 22246236,
+        "armeabi-v7a": 20024674
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.16"
+    "version": "1.0.17"
 }
