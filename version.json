@@ -1,8 +1,8 @@
 ﻿{
-    "buildNumber": 15,
+    "buildNumber": 16,
     "isMandatory": false,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "releaseNotes": "• Enabled v1+v2+v3 APK signing in release config for maximum compatibility across Android 6.0 through Android 15\n• Added Website Smart Android APK Installer with automatic device/CPU architecture detection across all 4 release variants\n• Added package-conflict troubleshooting guidance and live version.json sync across all web download buttons",
+    "releaseNotes": "• Fixed RenderFlex overflow errors in Admin Audit Trail across narrow displays\n• Upgraded background worker to a battery-optimized 30-minute offline + online task (syncs encrypted local reminders offline and checks for app updates online)\n• Preserved 2-hour repeat update notification cooldown with sound and heads-up banner",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -11,11 +11,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 61439259,
-        "x86_64": 23672801,
-        "arm64-v8a": 22180163,
-        "armeabi-v7a": 20024142
+        "universal": 61439276,
+        "x86_64": 23672807,
+        "arm64-v8a": 22180166,
+        "armeabi-v7a": 20024145
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.14"
+    "version": "1.0.15"
 }
