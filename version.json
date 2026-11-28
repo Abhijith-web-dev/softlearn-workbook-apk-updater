@@ -1,7 +1,7 @@
 ﻿{
-    "buildNumber": 7,
+    "buildNumber": 8,
     "isMandatory": false,
-    "releaseNotes": "• Complete UI/UX responsiveness overhaul: eliminated all RenderFlex layout overflows across Calendar, Coverage (Workforce Attendance), and Admin Hub\n• Flexible SectionEyebrow & responsive date navigation strips adapt cleanly to small screens (320px+) and high text scaling\n• Streamlined workforce participation cards, member rosters, and status badges with zero text collision\n• Smooth lifecycle data fetching preventing build-phase notification warnings\n• Fully verified with comprehensive responsive layout test suite",
+    "releaseNotes": "• Signed with dedicated private Softlearn Workbook release keystore (replaces debug certificate to resolve Google Play Protect warnings)\n• Removed REQUEST_INSTALL_PACKAGES permission by handing off matched APK updates cleanly to Android's native browser download & package installer\n• Preserves all features: in-app update notifications, ABI-matched APK links, 14-day offline workday alarms, encrypted cache, and 6x4 widget",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -10,11 +10,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 60919584,
-        "x86_64": 23383226,
-        "arm64-v8a": 21890582,
-        "armeabi-v7a": 19636250
+        "universal": 60853968,
+        "x86_64": 23317610,
+        "arm64-v8a": 21890502,
+        "armeabi-v7a": 19636170
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.6"
+    "version": "1.0.7"
 }
