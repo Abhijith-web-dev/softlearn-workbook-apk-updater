@@ -1,7 +1,7 @@
 ﻿{
-    "buildNumber": 8,
+    "buildNumber": 9,
     "isMandatory": false,
-    "releaseNotes": "• Signed with dedicated private Softlearn Workbook release keystore (replaces debug certificate to resolve Google Play Protect warnings)\n• Removed REQUEST_INSTALL_PACKAGES permission by handing off matched APK updates cleanly to Android's native browser download & package installer\n• Preserves all features: in-app update notifications, ABI-matched APK links, 14-day offline workday alarms, encrypted cache, and 6x4 widget",
+    "releaseNotes": "• Added Android heads-up floating banner notifications with sound & vibration when new app updates are available\n• Integrated app update alerts into the in-app Notification Center with tap-to-open update details\n• Added smart per-build deduplication and 30-minute lifecycle refresh throttling on app resume",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -10,11 +10,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 60853968,
-        "x86_64": 23317610,
+        "universal": 60919508,
+        "x86_64": 23383146,
         "arm64-v8a": 21890502,
         "armeabi-v7a": 19636170
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.7"
+    "version": "1.0.8"
 }
