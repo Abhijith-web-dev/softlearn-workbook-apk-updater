@@ -1,8 +1,8 @@
 ﻿{
-    "buildNumber": 14,
+    "buildNumber": 15,
     "isMandatory": false,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "releaseNotes": "• Upgraded in-app updater to Android's native PackageInstaller Session API with exact conflict & status reporting\n• Added pre-download signing certificate SHA-256 verification to detect package conflicts before installing\n• Added one-tap key migration: exports APK to Downloads and launches uninstall for older/debug builds",
+    "releaseNotes": "• Enabled v1+v2+v3 APK signing in release config for maximum compatibility across Android 6.0 through Android 15\n• Added Website Smart Android APK Installer with automatic device/CPU architecture detection across all 4 release variants\n• Added package-conflict troubleshooting guidance and live version.json sync across all web download buttons",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -11,11 +11,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 61406568,
-        "x86_64": 23640830,
-        "arm64-v8a": 22148186,
-        "armeabi-v7a": 19992158
+        "universal": 61439259,
+        "x86_64": 23672801,
+        "arm64-v8a": 22180163,
+        "armeabi-v7a": 20024142
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.13"
+    "version": "1.0.14"
 }
