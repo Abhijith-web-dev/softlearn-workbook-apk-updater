@@ -1,21 +1,21 @@
-﻿{
-    "buildNumber": 18,
-    "isMandatory": false,
-    "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "releaseNotes": "• Added Permissions & Update Options card in the Update section showing live 'Install unknown apps' status with one-tap ALLOW NOW button\n• Added Save APK Copy to Downloads option and clear summary of all 3 in-app update paths",
-    "releaseDate": "2026-11-28",
-    "downloadUrls": {
-        "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
-        "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
-        "arm64-v8a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
-        "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
-    },
-    "fileSizes": {
-        "universal": 61505327,
-        "x86_64": 23673336,
-        "arm64-v8a": 22246236,
-        "armeabi-v7a": 20024674
-    },
-    "minSupportedVersion": "1.0.0",
-    "version": "1.0.17"
+{
+    "buildNumber":  19,
+    "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
+    "version":  "1.0.18",
+    "isMandatory":  false,
+    "minSupportedVersion":  "1.0.0",
+    "releaseDate":  "2026-11-28",
+    "fileSizes":  {
+                      "universal":  61505368,
+                      "x86_64":  23673382,
+                      "arm64-v8a":  22246293,
+                      "armeabi-v7a":  20024725
+                  },
+    "releaseNotes":  "• Hardened in-app updater with HTTPS GitHub domain allowlist and pre-install APK signing certificate verification\n• Neutralized path-traversal vectors in native APK installer and encrypted local cache\n• Disabled Android cleartext HTTP traffic and ADB backup extraction",
+    "downloadUrls":  {
+                         "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
+                         "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
+                         "arm64-v8a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
+                         "armeabi-v7a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
+                     }
 }
