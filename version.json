@@ -1,7 +1,7 @@
 ﻿{
-    "buildNumber": 4,
+    "buildNumber": 5,
     "isMandatory": false,
-    "releaseNotes": "• Complete dark and light theme transition optimization across Overview, Coverage, Staff Registry, Dossier, and Report Submission dialog\n• Seamless contrast colors for texts, status indicators, action chips, and cards\n• Authentication cleanup: removed legacy testing & demo sections for streamlined enterprise sign-in\n• In-app Home screen overlay update notification popup with 1-tap install\n• Later snooze option with persistent Home update banner\n• 16 preloaded gender-contextualized WhatsApp birthday wishing messages",
+    "releaseNotes": "• Multi-device report synchronization: seamless instant sync between website and mobile app\n• Fixed document ID and user UID mapping for cross-platform reports\n• In-flight query deduplication, server rate-limit backoff, and 15s in-memory TTL caching\n• Self-service Forgot Password reset flow with 60s cooldown protection on login\n• App lifecycle resume synchronization when switching between laptop and phone",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -10,11 +10,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 60706496,
-        "x86_64": 23252058,
-        "arm64-v8a": 21824950,
-        "armeabi-v7a": 19619770
+        "universal": 60854048,
+        "x86_64": 23317690,
+        "arm64-v8a": 21890582,
+        "armeabi-v7a": 19636250
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.3"
+    "version": "1.0.4"
 }
