@@ -1,7 +1,7 @@
 ﻿{
-    "buildNumber": 9,
+    "buildNumber": 10,
     "isMandatory": false,
-    "releaseNotes": "• Added Android heads-up floating banner notifications with sound & vibration when new app updates are available\n• Integrated app update alerts into the in-app Notification Center with tap-to-open update details\n• Added smart per-build deduplication and 30-minute lifecycle refresh throttling on app resume",
+    "releaseNotes": "• Added Admin Direct Employee Removal & Leader Removal Request approval workflow with configurable permissions\n• Added instant active-session kick-out and local data purge for relieved employees\n• Migrated Android auth session tokens from plaintext SharedPreferences to ChaCha20+HMAC encrypted storage",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -10,11 +10,11 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 60919508,
-        "x86_64": 23383146,
-        "arm64-v8a": 21890502,
-        "armeabi-v7a": 19636170
+        "universal": 61034288,
+        "x86_64": 23383238,
+        "arm64-v8a": 21956130,
+        "armeabi-v7a": 19685414
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.8"
+    "version": "1.0.9"
 }
