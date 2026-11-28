@@ -1,20 +1,20 @@
 ﻿{
-    "buildNumber":  3,
-    "isMandatory":  false,
-    "releaseNotes":  "• In-app Home screen overlay update notification popup with 1-tap install\\n• Later snooze option with persistent Home update banner\\n• Auto-launching streamed APK download and native package installer\\n• Battery-optimized GitHub raw CDN version manifest checks\\n• 16 preloaded gender-contextualized WhatsApp birthday wishing messages",
-    "releaseDate":  "2026-11-27",
-    "downloadUrls":  {
-                         "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
-                         "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
-                         "arm64-v8a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
-                         "armeabi-v7a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
-                     },
-    "fileSizes":  {
-                      "universal":  57282269,
-                      "x86_64":  23251926,
-                      "arm64-v8a":  21759282,
-                      "armeabi-v7a":  19554102
-                  },
-    "minSupportedVersion":  "1.0.0",
-    "version":  "1.0.2"
+    "buildNumber": 4,
+    "isMandatory": false,
+    "releaseNotes": "• Complete dark and light theme transition optimization across Overview, Coverage, Staff Registry, Dossier, and Report Submission dialog\n• Seamless contrast colors for texts, status indicators, action chips, and cards\n• Authentication cleanup: removed legacy testing & demo sections for streamlined enterprise sign-in\n• In-app Home screen overlay update notification popup with 1-tap install\n• Later snooze option with persistent Home update banner\n• 16 preloaded gender-contextualized WhatsApp birthday wishing messages",
+    "releaseDate": "2026-11-28",
+    "downloadUrls": {
+        "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
+        "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
+        "arm64-v8a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
+        "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
+    },
+    "fileSizes": {
+        "universal": 60706496,
+        "x86_64": 23252058,
+        "arm64-v8a": 21824950,
+        "armeabi-v7a": 19619770
+    },
+    "minSupportedVersion": "1.0.0",
+    "version": "1.0.3"
 }
