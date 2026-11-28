@@ -1,7 +1,7 @@
 ﻿{
-    "buildNumber": 6,
+    "buildNumber": 7,
     "isMandatory": false,
-    "releaseNotes": "• 100% offline-ready: instant zero-latency opening and offline viewing for Calendar, Coverage Overview, Staff Registry, Colleagues, and Teams\n• GZIP-compressed authenticated encrypted cache (ChaCha20 + HMAC-SHA256) storing last-viewed state with minimal memory footprint\n• 14-day rolling hardware alarm system operating reliably offline without internet\n• Smart workday filter: automatically silences reminders on Sundays, configured weekly rest days, Indian Gazetted and SEC Academic holidays, and recorded leaves\n• Offline report submission queue: safely records reports locally and automatically syncs when network is restored",
+    "releaseNotes": "• Complete UI/UX responsiveness overhaul: eliminated all RenderFlex layout overflows across Calendar, Coverage (Workforce Attendance), and Admin Hub\n• Flexible SectionEyebrow & responsive date navigation strips adapt cleanly to small screens (320px+) and high text scaling\n• Streamlined workforce participation cards, member rosters, and status badges with zero text collision\n• Smooth lifecycle data fetching preventing build-phase notification warnings\n• Fully verified with comprehensive responsive layout test suite",
     "releaseDate": "2026-11-28",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
@@ -16,5 +16,5 @@
         "armeabi-v7a": 19636250
     },
     "minSupportedVersion": "1.0.0",
-    "version": "1.0.5"
+    "version": "1.0.6"
 }
