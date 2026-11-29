@@ -1,17 +1,17 @@
 ﻿{
-    "buildNumber": 27,
+    "buildNumber": 28,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.0.26",
+    "version": "1.0.27",
     "isMandatory": false,
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2026-11-29",
     "fileSizes": {
-        "universal": 61938032,
-        "x86_64": 23974969,
-        "arm64-v8a": 22482330,
-        "armeabi-v7a": 20260766
+        "universal": 61938092,
+        "x86_64": 23975032,
+        "arm64-v8a": 22482394,
+        "armeabi-v7a": 20260837
     },
-    "releaseNotes": "• Widget Auto-Sizing: Android Home Screen AppWidget now auto-sizes seamlessly across 2x1 compact, 4x2 standard, and 6x4 expanded layouts on Android 12/14 launchers\n• AppWidget Preview Asset: Generated official widget preview graphics for Android widget picker\n• In-App Glance Card: Embedded auto-sizing 6x4 Glance Card natively at top of Calendar screen with light/dark theme support",
+    "releaseNotes": "• Hour Calculation Operations: Automatic task duration parsing from lecture time slots and manual duration inputs across mobile and web\n• Live Time Tracking: Real-time hours logged counter and duration chips in Report Dialog and Calendar Day Inspector\n• Home Screen Widget & Glance Updates: Accurate daily total hours rendered in HomeGlanceWidget6x4 and Android AppWidget\n• Team & Admin Analytics: Aggregated team total hours metric in Leader Dashboard with individual member duration breakdown and full Excel/CSV/HTML export support",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
         "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
