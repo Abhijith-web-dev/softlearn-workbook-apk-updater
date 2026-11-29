@@ -1,15 +1,15 @@
 ﻿{
-    "buildNumber":  21,
-    "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version":  "1.0.20",
-    "isMandatory":  false,
-    "minSupportedVersion":  "1.0.0",
-    "releaseDate":  "2026-11-29",
+    "buildNumber": 22,
+    "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
+    "version": "1.0.21",
+    "isMandatory": false,
+    "minSupportedVersion": "1.0.0",
+    "releaseDate": "2026-11-29",
     "fileSizes": {
-        "universal": 61562517,
+        "universal": 61562519,
         "x86_64": 23796065,
-        "arm64-v8a": 22303426,
-        "armeabi-v7a": 20147414
+        "arm64-v8a": 22303424,
+        "armeabi-v7a": 20147418
     },
     "releaseNotes": "• Clean production package ID (com.softlearn.workbook) resolving Oppo/ColorOS certificate and package conflicts\n• Production-level hardening: crash shielding, graceful error boundary, and sanitized release logging\n• Hardened Proguard/R8 rules for background WorkManager and native method channels\n• Optimized web production bundle with vendor code-splitting\n• Battery-optimized 90-minute background worker for updates & workday reminders\n• Perfect circular bottom navigation center action button with Apple spring haptics\n• Fluid Apple butter-flow Cupertino transitions",
     "downloadUrls":  {
