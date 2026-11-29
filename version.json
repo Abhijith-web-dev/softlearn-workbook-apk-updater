@@ -1,17 +1,17 @@
 {
-    "buildNumber":  19,
+    "buildNumber":  20,
     "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version":  "1.0.18",
+    "version":  "1.0.19",
     "isMandatory":  false,
     "minSupportedVersion":  "1.0.0",
-    "releaseDate":  "2026-11-28",
+    "releaseDate":  "2026-11-29",
     "fileSizes":  {
-                      "universal":  61505368,
-                      "x86_64":  23673382,
-                      "arm64-v8a":  22246293,
-                      "armeabi-v7a":  20024725
+                      "universal":  61521748,
+                      "x86_64":  23673385,
+                      "arm64-v8a":  22246272,
+                      "armeabi-v7a":  20041115
                   },
-    "releaseNotes":  "• Hardened in-app updater with HTTPS GitHub domain allowlist and pre-install APK signing certificate verification\n• Neutralized path-traversal vectors in native APK installer and encrypted local cache\n• Disabled Android cleartext HTTP traffic and ADB backup extraction",
+    "releaseNotes":  "• Isolated debug build ID (.debug suffix) to prevent debug vs release signing key collisions\n• Added all-users uninstall prompt handling for device profiles\n• Pre-migration cache and key wiping before uninstallation\n• In-app conflict troubleshooting guidance",
     "downloadUrls":  {
                          "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
                          "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
