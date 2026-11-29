@@ -6,12 +6,12 @@
     "minSupportedVersion":  "1.0.0",
     "releaseDate":  "2026-11-29",
     "fileSizes":  {
-                      "universal":  61423642,
-                      "x86_64":  23673565,
-                      "arm64-v8a":  22180937,
-                      "armeabi-v7a":  20008521
+                      "universal":  61562517,
+                      "x86_64":  23796051,
+                      "arm64-v8a":  22303425,
+                      "armeabi-v7a":  20147394
                   },
-    "releaseNotes":  "• Battery-optimized 90-minute background worker for updates \u0026 workday reminders\n• Perfect circular bottom navigation center action button with Apple spring haptics\n• Fluid Apple butter-flow Cupertino transitions across light \u0026 dark themes\n• Instant cache-busting check \u0026 manual notification bypass",
+    "releaseNotes":  "• Production-level hardening: crash shielding, graceful error boundary, and sanitized release logging\n• Hardened Proguard/R8 rules for background WorkManager and native method channels\n• Optimized web production bundle with vendor code-splitting\n• Battery-optimized 90-minute background worker for updates \u0026 workday reminders\n• Perfect circular bottom navigation center action button with Apple spring haptics\n• Fluid Apple butter-flow Cupertino transitions",
     "downloadUrls":  {
                          "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
                          "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
