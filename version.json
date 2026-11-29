@@ -1,17 +1,17 @@
 ﻿{
-    "buildNumber": 24,
+    "buildNumber": 25,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.0.23",
+    "version": "1.0.24",
     "isMandatory": false,
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2026-11-29",
     "fileSizes": {
-        "universal": 61775888,
-        "x86_64": 23861967,
-        "arm64-v8a": 22434862,
-        "armeabi-v7a": 20164160
+        "universal": 61792329,
+        "x86_64": 23862034,
+        "arm64-v8a": 22434925,
+        "armeabi-v7a": 20180607
     },
-    "releaseNotes": "• Dedicated Removal Section & Logic: Prominent pending removal banner on Admin dashboard, Quick Actions, and Admin drawer navigation\n• Leader Offboarding Tracker: Transparent tracking modal in both Web and Mobile dashboards displaying status (Pending, Rejected with reason, or Approved/Removed)\n• Hardened Firestore Rules: Expanded isLeader validation and authenticated leader removal request workflows\n• Real-Time Admin Badges: Dynamic pending counts on Web Admin tab and Mobile drawer\n• Optimized Production Build: Complete test suite verified, zero lint warnings, split-per-ABI APKs",
+    "releaseNotes": "• App-Open Update Checks: Checks for latest updates automatically every time the app is launched or resumed from background\n• CDN Cache-Busting: Dynamic cache-buster timestamp ensures immediate delivery of newest releases\n• Auth Screen Update Banner: Informs unauthenticated users directly on login screen if an update is available\n• Removal Approvals Section: Dedicated pending removal approvals hub for admins and transparent offboarding tracking for leaders",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
         "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
