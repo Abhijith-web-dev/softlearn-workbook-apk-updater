@@ -1,21 +1,21 @@
 ﻿{
-    "buildNumber": 23,
+    "buildNumber": 24,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.0.22",
+    "version": "1.0.23",
     "isMandatory": false,
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2026-11-29",
     "fileSizes": {
-        "universal": 61562782,
-        "x86_64": 23796330,
-        "arm64-v8a": 22303681,
-        "armeabi-v7a": 20147673
+        "universal": 61775888,
+        "x86_64": 23861967,
+        "arm64-v8a": 22434862,
+        "armeabi-v7a": 20164160
     },
-    "releaseNotes": "• Enhanced Coverage & Overview employee cards: increased height, breathable padding, and modern Apple-style rounded corners\n• Enlarged action buttons with touch-optimized targets and distinct icons (Performance Dossier & Removal Requests)\n• Clean production package ID (com.softlearn.workbook) resolving Oppo/ColorOS certificate and package conflicts\n• Battery-optimized 90-minute background worker for updates & workday reminders",
-    "downloadUrls":  {
-                         "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
-                         "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
-                         "arm64-v8a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
-                         "armeabi-v7a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
-                     }
+    "releaseNotes": "• Dedicated Removal Section & Logic: Prominent pending removal banner on Admin dashboard, Quick Actions, and Admin drawer navigation\n• Leader Offboarding Tracker: Transparent tracking modal in both Web and Mobile dashboards displaying status (Pending, Rejected with reason, or Approved/Removed)\n• Hardened Firestore Rules: Expanded isLeader validation and authenticated leader removal request workflows\n• Real-Time Admin Badges: Dynamic pending counts on Web Admin tab and Mobile drawer\n• Optimized Production Build: Complete test suite verified, zero lint warnings, split-per-ABI APKs",
+    "downloadUrls": {
+        "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
+        "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
+        "arm64-v8a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
+        "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
+    }
 }
