@@ -1,17 +1,17 @@
-{
-    "buildNumber":  20,
+﻿{
+    "buildNumber":  21,
     "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version":  "1.0.19",
+    "version":  "1.0.20",
     "isMandatory":  false,
     "minSupportedVersion":  "1.0.0",
     "releaseDate":  "2026-11-29",
     "fileSizes":  {
-                      "universal":  61521748,
-                      "x86_64":  23673385,
-                      "arm64-v8a":  22246272,
-                      "armeabi-v7a":  20041115
+                      "universal":  61423642,
+                      "x86_64":  23673565,
+                      "arm64-v8a":  22180937,
+                      "armeabi-v7a":  20008521
                   },
-    "releaseNotes":  "• Isolated debug build ID (.debug suffix) to prevent debug vs release signing key collisions\n• Added all-users uninstall prompt handling for device profiles\n• Pre-migration cache and key wiping before uninstallation\n• In-app conflict troubleshooting guidance",
+    "releaseNotes":  "• Battery-optimized 90-minute background worker for updates \u0026 workday reminders\n• Perfect circular bottom navigation center action button with Apple spring haptics\n• Fluid Apple butter-flow Cupertino transitions across light \u0026 dark themes\n• Instant cache-busting check \u0026 manual notification bypass",
     "downloadUrls":  {
                          "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
                          "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
