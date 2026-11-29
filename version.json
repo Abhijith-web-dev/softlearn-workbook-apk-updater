@@ -1,17 +1,17 @@
 ﻿{
-    "buildNumber": 25,
+    "buildNumber": 26,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.0.24",
+    "version": "1.0.25",
     "isMandatory": false,
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2026-11-29",
     "fileSizes": {
-        "universal": 61792329,
-        "x86_64": 23862034,
-        "arm64-v8a": 22434925,
-        "armeabi-v7a": 20180607
+        "universal": 61808710,
+        "x86_64": 23862035,
+        "arm64-v8a": 22434922,
+        "armeabi-v7a": 20196975
     },
-    "releaseNotes": "• App-Open Update Checks: Checks for latest updates automatically every time the app is launched or resumed from background\n• CDN Cache-Busting: Dynamic cache-buster timestamp ensures immediate delivery of newest releases\n• Auth Screen Update Banner: Informs unauthenticated users directly on login screen if an update is available\n• Removal Approvals Section: Dedicated pending removal approvals hub for admins and transparent offboarding tracking for leaders",
+    "releaseNotes": "• App-Open Update Checks: Checks for latest updates automatically every time the app is launched or resumed from background with multi-tier fallback (GitHub API + Raw + Releases)\n• Headless Background Notifications: Background task checks for updates periodic & one-off even when the app was never opened that day, posting system notifications\n• Removal Approvals Section: Dedicated pending removal approvals hub for admins and transparent offboarding tracking for leaders",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
         "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
