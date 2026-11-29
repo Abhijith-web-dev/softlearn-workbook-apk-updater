@@ -5,13 +5,13 @@
     "isMandatory":  false,
     "minSupportedVersion":  "1.0.0",
     "releaseDate":  "2026-11-29",
-    "fileSizes":  {
-                      "universal":  61562517,
-                      "x86_64":  23796051,
-                      "arm64-v8a":  22303425,
-                      "armeabi-v7a":  20147394
-                  },
-    "releaseNotes":  "• Production-level hardening: crash shielding, graceful error boundary, and sanitized release logging\n• Hardened Proguard/R8 rules for background WorkManager and native method channels\n• Optimized web production bundle with vendor code-splitting\n• Battery-optimized 90-minute background worker for updates \u0026 workday reminders\n• Perfect circular bottom navigation center action button with Apple spring haptics\n• Fluid Apple butter-flow Cupertino transitions",
+    "fileSizes": {
+        "universal": 61562517,
+        "x86_64": 23796065,
+        "arm64-v8a": 22303426,
+        "armeabi-v7a": 20147414
+    },
+    "releaseNotes": "• Clean production package ID (com.softlearn.workbook) resolving Oppo/ColorOS certificate and package conflicts\n• Production-level hardening: crash shielding, graceful error boundary, and sanitized release logging\n• Hardened Proguard/R8 rules for background WorkManager and native method channels\n• Optimized web production bundle with vendor code-splitting\n• Battery-optimized 90-minute background worker for updates & workday reminders\n• Perfect circular bottom navigation center action button with Apple spring haptics\n• Fluid Apple butter-flow Cupertino transitions",
     "downloadUrls":  {
                          "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
                          "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
