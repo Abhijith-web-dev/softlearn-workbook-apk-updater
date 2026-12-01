@@ -1,17 +1,17 @@
 ﻿{
-    "buildNumber":  31,
+    "buildNumber":  32,
     "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version":  "1.0.30",
+    "version":  "1.0.31",
     "isMandatory":  false,
     "minSupportedVersion":  "1.0.0",
     "releaseDate":  "2026-12-01",
     "fileSizes":  {
                       "universal":  61973045,
-                      "x86_64":  23977212,
-                      "arm64-v8a":  22484573,
-                      "armeabi-v7a":  20295785
+                      "x86_64":  23981352,
+                      "arm64-v8a":  22488708,
+                      "armeabi-v7a":  20299920
                   },
-    "releaseNotes":  "Fix Admin Home screen overlap, upgrade status/empty cards to SoftCard, and tighten mobile AppBar and Operations Hub card spacing",
+    "releaseNotes":  "Reliable 25-minute GitHub update checks, single app-entry popup notification, and Soft-Glass UI/UX upgrade for updater and Android home widget",
     "downloadUrls":  {
                          "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
                          "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
