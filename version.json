@@ -1,21 +1,21 @@
 ﻿{
-    "buildNumber": 29,
-    "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.0.28",
-    "isMandatory": false,
-    "minSupportedVersion": "1.0.0",
-    "releaseDate": "2026-11-29",
-    "fileSizes": {
-        "universal": 61954480,
-        "x86_64": 23975043,
-        "arm64-v8a": 22482393,
-        "armeabi-v7a": 20277220
-    },
-    "releaseNotes": "• Ultra-Reliable In-App Auto-Update Fetching: Added jsDelivr edge CDN fallback, linear backoff retries, and multi-endpoint failover across raw GitHub, Contents API, and Releases API\n• Throttled Resume Checks: Smart debouncing prevents network thrashing while guaranteeing automatic update checks on app open and resume\n• Hour Calculation Operations: Task duration calculation from lecture time slots and manual inputs with live badges, glance cards, and team dashboard reporting",
-    "downloadUrls": {
-        "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
-        "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
-        "arm64-v8a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
-        "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
-    }
+    "buildNumber":  30,
+    "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
+    "version":  "1.0.29",
+    "isMandatory":  false,
+    "minSupportedVersion":  "1.0.0",
+    "releaseDate":  "2026-12-01",
+    "fileSizes":  {
+                      "universal":  61972992,
+                      "x86_64":  23977160,
+                      "arm64-v8a":  22484521,
+                      "armeabi-v7a":  20295731
+                  },
+    "releaseNotes":  "• Soft-Glass UI Redesign: Plus Jakarta Sans \u0026 Inter typography with Periwinkle Blue, Soft Purple, and Vibrant Orange theme tokens across Light, Dark, and System modes\n• Floating Pill Navigation \u0026 Bento Cards: Adaptive mobile floating pill bar, tablet sidebar layout, segmented arc gauges, and weekly rounded pill bar charts\n• Smooth Motion \u0026 Scrolling: Global spring BouncingScrollPhysics, GPU staggered entrances, and tactile pressable feedback",
+    "downloadUrls":  {
+                         "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
+                         "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
+                         "arm64-v8a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
+                         "armeabi-v7a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
+                     }
 }
