@@ -1,17 +1,17 @@
 ﻿{
-    "buildNumber":  30,
+    "buildNumber":  31,
     "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version":  "1.0.29",
+    "version":  "1.0.30",
     "isMandatory":  false,
     "minSupportedVersion":  "1.0.0",
     "releaseDate":  "2026-12-01",
     "fileSizes":  {
-                      "universal":  61972992,
-                      "x86_64":  23977160,
-                      "arm64-v8a":  22484521,
-                      "armeabi-v7a":  20295731
+                      "universal":  61973045,
+                      "x86_64":  23977212,
+                      "arm64-v8a":  22484573,
+                      "armeabi-v7a":  20295785
                   },
-    "releaseNotes":  "• Soft-Glass UI Redesign: Plus Jakarta Sans \u0026 Inter typography with Periwinkle Blue, Soft Purple, and Vibrant Orange theme tokens across Light, Dark, and System modes\n• Floating Pill Navigation \u0026 Bento Cards: Adaptive mobile floating pill bar, tablet sidebar layout, segmented arc gauges, and weekly rounded pill bar charts\n• Smooth Motion \u0026 Scrolling: Global spring BouncingScrollPhysics, GPU staggered entrances, and tactile pressable feedback",
+    "releaseNotes":  "Fix Admin Home screen overlap, upgrade status/empty cards to SoftCard, and tighten mobile AppBar and Operations Hub card spacing",
     "downloadUrls":  {
                          "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
                          "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
