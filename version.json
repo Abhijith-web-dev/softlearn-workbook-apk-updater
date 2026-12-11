@@ -1,23 +1,23 @@
 ﻿{
-    "buildNumber": 39,
+    "buildNumber": 40,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "isMandatory": false,
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2026-12-11",
     "fileSizes": {
-        "universal": 63913592,
-        "x86_64": 25114967,
-        "arm64-v8a": 23622323,
-        "armeabi-v7a": 21449927
+        "universal": 63848065,
+        "x86_64": 25049426,
+        "arm64-v8a": 23622318,
+        "armeabi-v7a": 21449920
     },
     "fileSha256": {
-        "universal": "a80a32989c2c3dfcd55a9fcee17da781a4d9fd6aa6947b13cc6ea378cf6fd752",
-        "x86_64": "177df907865e0dad071a2279595b414d72beb2a4bb883cce1cd7d6e761be365e",
-        "arm64-v8a": "a7a4ba28fa9b773db8909f479fe392c519f6cf31f92566525d536619c7a20148",
-        "armeabi-v7a": "95cbbca187e6dacfc87729a777fa699384e1d104d1d1c1d591eb1aff3a67a40b"
+        "universal": "cfc1ac46acb1e9b449dc7be309a7f657d49e08eb8781b9031a8f1ab9951fbbdd",
+        "x86_64": "4df2518ae647148c332ad30d5afa73c595698bb2e216b76e4e0324cb4f821cd6",
+        "arm64-v8a": "8a12cb2a1041f083939462d5f0ca83b07959be85fa6fd4a3417ac56e05fa27cc",
+        "armeabi-v7a": "c2bbc3b0d536e1f4d0e2380c2267c204b3bba68df7e44b561bfedcaa8003ccc9"
     },
-    "releaseNotes": "Animated 400ms Softlearn logo dot-swapping loader & cloud sync indicator, plus mandatory 6:00 PM working-day slot notification and toggleable 6:00 PM Work-Done Alarm",
+    "releaseNotes": "Removed SVG loader in favor of clean native indicators, upgraded ARM water-wave theme ripple to BlendMode.dstOut + toImageSync for Debug parity, and added ETag realtime GitHub update fetching",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
         "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
