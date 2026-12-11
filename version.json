@@ -1,17 +1,17 @@
 ﻿{
-    "buildNumber": 36,
+    "buildNumber": 37,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "isMandatory": false,
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2026-12-11",
     "fileSizes": {
-        "universal": 63733231,
-        "x86_64": 25049277,
-        "arm64-v8a": 23556641,
-        "armeabi-v7a": 21400617
+        "universal": 63733229,
+        "x86_64": 25049283,
+        "arm64-v8a": 23556653,
+        "armeabi-v7a": 21400621
     },
-    "releaseNotes": "Fixed water-wave theme ripple on ARM release builds, upgraded self-updater with resumable Range downloads & rate-limit-free GitHub fetcher, hardened native installer & clean-reinstall flow, plus Work Load matrix exports and unified time-slot selector",
+    "releaseNotes": "Production ARM water-wave theme ripple fix (1.0x fast snapshot capture, 1-frame pre-flip paint sync, and GPU vector wave fallback) plus resumable self-updater",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
         "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
