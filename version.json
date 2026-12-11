@@ -1,15 +1,15 @@
 ﻿{
-    "buildNumber": 33,
+    "buildNumber": 34,
     "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.0.32",
+    "version": "1.0.4",
     "isMandatory": false,
     "minSupportedVersion": "1.0.0",
     "releaseDate": "2026-12-11",
     "fileSizes": {
-        "universal": 63733232,
-        "x86_64": 25049284,
-        "arm64-v8a": 23556643,
-        "armeabi-v7a": 21400622
+        "universal": 63733240,
+        "x86_64": 25049294,
+        "arm64-v8a": 23556645,
+        "armeabi-v7a": 21400619
     },
     "releaseNotes": "Work Load time-slot matrix Excel & HTML exports (15d/3m presets, Admin exclusion), unified time-slot selection with duplicate blocking, iOS-smooth Android transitions, widget stability fix, and Issue Staff ID dialog overflow fix",
     "downloadUrls": {
