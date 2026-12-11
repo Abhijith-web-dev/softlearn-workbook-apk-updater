@@ -1,13 +1,13 @@
 {
-    "version": "1.1.5",
-    "build_number": 40,
+    "version": "1.1.6",
+    "build_number": 41,
     "min_launcher_version": "1.0.0",
     "signing_sha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
     "release_date": "2026-12-11",
-    "release_notes": "Removed SVG loader in favor of clean native indicators, upgraded ARM water-wave theme ripple to BlendMode.dstOut + toImageSync for Debug parity, and added ETag realtime GitHub update fetching",
+    "release_notes": "Battery-optimized 2h closed-app updater with every-open check & persistent ETag cache, 60m smart widget sync with overnight/logged skip, alarm-sync deduplication, and 900ms water-wave theme ripple",
     "package_url": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
-    "size": 63848065,
-    "sha256": "cfc1ac46acb1e9b449dc7be309a7f657d49e08eb8781b9031a8f1ab9951fbbdd",
+    "size": 63913613,
+    "sha256": "c50d45914bdd207f743dcabc6c30f4126c97442e4ba5fb97d8019a694ee6a4a1",
     "downloadUrls": {
         "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
         "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
@@ -15,15 +15,15 @@
         "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
     },
     "fileSizes": {
-        "universal": 63848065,
-        "x86_64": 25049426,
-        "arm64-v8a": 23622318,
-        "armeabi-v7a": 21449920
+        "universal": 63913613,
+        "x86_64": 25114961,
+        "arm64-v8a": 23622325,
+        "armeabi-v7a": 21449921
     },
     "fileSha256": {
-        "universal": "cfc1ac46acb1e9b449dc7be309a7f657d49e08eb8781b9031a8f1ab9951fbbdd",
-        "x86_64": "4df2518ae647148c332ad30d5afa73c595698bb2e216b76e4e0324cb4f821cd6",
-        "arm64-v8a": "8a12cb2a1041f083939462d5f0ca83b07959be85fa6fd4a3417ac56e05fa27cc",
-        "armeabi-v7a": "c2bbc3b0d536e1f4d0e2380c2267c204b3bba68df7e44b561bfedcaa8003ccc9"
+        "universal": "c50d45914bdd207f743dcabc6c30f4126c97442e4ba5fb97d8019a694ee6a4a1",
+        "x86_64": "44ebe6657fa9dcb712538d3ec75ba32f1865ed65183563e6633bf58a8e2748d2",
+        "arm64-v8a": "ce91fb7316e15e48a1de3a1ccd503602a026e9e9d109711ecdcaa250e337b33e",
+        "armeabi-v7a": "10a111305ea53b7de6f545bf8ec57bbbb4a2503fea061a1fd7f2df9e6ef93290"
     }
 }
