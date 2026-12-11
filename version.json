@@ -1,27 +1,21 @@
 ﻿{
-    "buildNumber": 41,
-    "signingSha256": "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version": "1.1.6",
-    "isMandatory": false,
-    "minSupportedVersion": "1.0.0",
-    "releaseDate": "2026-12-11",
-    "fileSizes": {
-        "universal": 63913613,
-        "x86_64": 25114961,
-        "arm64-v8a": 23622325,
-        "armeabi-v7a": 21449921
-    },
-    "fileSha256": {
-        "universal": "c50d45914bdd207f743dcabc6c30f4126c97442e4ba5fb97d8019a694ee6a4a1",
-        "x86_64": "44ebe6657fa9dcb712538d3ec75ba32f1865ed65183563e6633bf58a8e2748d2",
-        "arm64-v8a": "ce91fb7316e15e48a1de3a1ccd503602a026e9e9d109711ecdcaa250e337b33e",
-        "armeabi-v7a": "10a111305ea53b7de6f545bf8ec57bbbb4a2503fea061a1fd7f2df9e6ef93290"
-    },
-    "releaseNotes": "Battery-optimized 2h closed-app updater with every-open check & persistent ETag cache, 60m smart widget sync with overnight/logged skip, alarm-sync deduplication, and 900ms water-wave theme ripple",
-    "downloadUrls": {
-        "universal": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
-        "x86_64": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
-        "arm64-v8a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
-        "armeabi-v7a": "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
-    }
+    "buildNumber":  42,
+    "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
+    "version":  "1.1.7",
+    "isMandatory":  false,
+    "minSupportedVersion":  "1.0.0",
+    "releaseDate":  "2026-12-11",
+    "fileSizes":  {
+                      "universal":  80416964,
+                      "x86_64":  33048445,
+                      "arm64-v8a":  30558103,
+                      "armeabi-v7a":  26706439
+                  },
+    "releaseNotes":  "90s QR Web Sign-In via Cloudflare Worker, Active Sessions \u0026 Devices, and Dual-Layer Instant Session Revocation.",
+    "downloadUrls":  {
+                         "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
+                         "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
+                         "arm64-v8a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-arm64-v8a-release.apk",
+                         "armeabi-v7a":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-armeabi-v7a-release.apk"
+                     }
 }
