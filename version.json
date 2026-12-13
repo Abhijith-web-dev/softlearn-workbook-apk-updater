@@ -1,17 +1,17 @@
 ﻿{
-    "buildNumber":  42,
+    "buildNumber":  43,
     "signingSha256":  "CDC987AE2F506AFA54D47A38B79F66C8E5B6444B735E35C79D363F19DBAB19BF",
-    "version":  "1.1.7",
+    "version":  "1.1.8",
     "isMandatory":  false,
     "minSupportedVersion":  "1.0.0",
-    "releaseDate":  "2026-12-11",
+    "releaseDate":  "2026-12-13",
     "fileSizes":  {
-                      "universal":  80416964,
-                      "x86_64":  33048445,
-                      "arm64-v8a":  30558103,
-                      "armeabi-v7a":  26706439
+                      "universal":  80449899,
+                      "x86_64":  33048630,
+                      "arm64-v8a":  30558269,
+                      "armeabi-v7a":  26739376
                   },
-    "releaseNotes":  "90s QR Web Sign-In via Cloudflare Worker, Active Sessions \u0026 Devices, and Dual-Layer Instant Session Revocation.",
+    "releaseNotes":  "Staff Registry multi-app invitation sharing, unused invite deletion, direct WhatsApp phone chat, and Application Shield dialog fix.",
     "downloadUrls":  {
                          "universal":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-release.apk",
                          "x86_64":  "https://github.com/Abhijith-web-dev/softlearn-workbook-apk-updater/raw/main/app-x86_64-release.apk",
